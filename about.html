@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SVFC About</title>
+
+  <!-- Fonts and Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="top-bar">
+      <div class="top-bar-left">
+        <span><i class='bx bxs-bell'></i> 25-26 School Year Information <a href="#">Learn More</a></span>
+      </div>
+      <div class="top-bar-right">
+        <a href="about.html" class="active">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://portal.svfc-edu.com/login" class="portal-link">Portal</a>
+        <a href="login.html">Login</a>
+        <a href="#" id="desktop-search">
+                    <i class='bx bx-search-alt'></i></a>
+      </div>
+    </div>
+
+    <nav class="main-navbar">
+      <div class="logo">
+        <img src="assets/logo.png" alt="SVFC Logo">
+        <span>St. Vincent de Ferrer College of Camarin, Inc.</span>
+      </div>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="admission.html">Admissions</a></li>
+          <li><a href="registrar.html">Registrar</a></li>
+          <li><a href="jobs.html">Jobs</a></li>
+        </ul>
+        <a href="https://svfc-edu.com/" class="enroll-btn">Enroll Now</a>
+      </div>
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <a href="#"><i class='bx bx-menu'></i></a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Page Title -->
+  <div class="page-title">
+    <h1>About SVFC</h1>
+  </div>
+
+  <!-- History Section -->
+  <section class="about-history">
+    <h2>History</h2>
+    <div class="history-content">
+      <p>
+        The St. Vincent de Ferrer College of Camarin, Inc. is a private educational institution run by a family of selfless educators and named St. Vincent de Ferrer Academy , Inc. in 2001. Its stated objectives are as follows:<br>
+        1. To provide quality yet affordable education to poor but academically equipped youths;<br>
+        2. To support the government's goal of bringing all Filipinos to school;<br>
+        3. To help alleviate the standard of living of the people of Camarin by providing courses/programs responsive to the demands of the community;<br>
+        4. To help promote a continuing interest in education as well as improve the standards of living of the people of Camarin by providing the demands of an emerging..; and,<br>
+        5. To help enhance and uplift the dignity and prestige of the under-privileged and low income residents by...
+      </p>
+      <img src="https://svfc-edu.com/public/img/facilities/school_building/img_2.jpg" alt="SVFC History">
+    </div>
+  </section>
+
+  <!-- College Seal Section -->
+  <section class="college-seal">
+    <h2>College Seal</h2>
+    <div class="seal-content">
+      <img src="assets/logo.png" alt="SVFC College Seal">
+      <p>
+        <strong>BOOK</strong><br>
+         Symbolizes education, the learning and knowledge that the college strives to provide for Camarinians and the rest of the nation.<br><br>
+         
+         <strong>TORCH</strong><br>
+         Represents the light that guides the college in its devotion to serve the Camarinians and the nation through instruction, research, and community extension.<br><br>
+
+         <strong>GEAR</strong><br>
+        Stands for the business, accountancy and hospitality management courses it offers.<br><br>
+
+        <strong>GRADUATION CAP AND DIPLOMA</strong><br>
+        Signify progress, completion of an achievement, self-proved and success in life which St. Vincent de Ferrer College of Camarin, Inc. pledged to bequeath to Camarinians
+      </p>
+    </div>
+  </section>
+
+  <!-- SVFC Hymn Section -->
+  <section class="svfc-hymn">
+    <h2>SVFC Hymn</h2>
+    <div class="hymn-content">
+      <div class="lyrics">
+        <p id="lyrics-snippet">
+          1st Stanza:<br>
+          To learn, to love, together we will be<br>
+          We must prepare to meet the challenges we face ahead to come<br>
+          To face the world, is easy and is fun.<br>
+          If only done together with knowledge in this hand (hoooh).<br>
+          <br>
+          Chorus:<br>
+          To serve the world is beautiful as it could be,<br>
+          Like a lovely dove, flying high up above.<br>
+          If we learn, if only we learn to love<br>
+          S - V - F - C<br>
+          S - V - F - C<br>
+          St. Vincent de Ferrer College!<br>
+          (hoooh)<br>
+        </p>
+        <a href="https://svfc-edu.com/about/svfc_hymn" target="_blank" class="view-more-btn">Full Lyrics</a>
+      </div>
+      <div class="hymn-video">
+        <iframe width="100%" height="315" src="https://www.youtube.com/embed/YOUR_VIDEO_ID" 
+                title="SVFC Hymn" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <h3>SVFC ADDRESS</h3>
+        <p>SVFC Compound, San Vicente Ferrer Road,<br> Brgy. 178, Camarin, Caloocan City</p>
+      </div>
+      <div class="footer-column">
+        <h3>OUR NEWSLETTER</h3>
+        <form>
+          <input type="email" placeholder="Your E-mail" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+      <div class="footer-column">
+        <h3>FOLLOW US</h3>
+        <div class="social-icons">
+          <a href="#"><i class='bx bxl-facebook-circle'></i></a>
+          <a href="#"><i class='bx bxl-youtube'></i></a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h3>CALL US</h3>
+        <p>0968-729-2593 | 0969-597-2577<br>0908-658-1680 | 0969-597-2586</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© Copyright St. Vincent de Ferrer College of Camarin, Inc. All Rights Reserved</p>
+      <p>@ShamelleCalcetas</p>
+    </div>
+  </footer>
+</body>
+</html>

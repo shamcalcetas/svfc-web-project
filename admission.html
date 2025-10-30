@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVFC Admissions</title>
+  
+    <!-- Fonts and Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Header (Same as Registrar) -->
+    <header>
+        <!-- Top Bar -->
+        <div class="top-bar">
+            <div class="top-bar-left">
+                <span><i class='bx bxs-bell'></i> 25-26 School Year Information <a href="#">Learn More</a></span>
+            </div>
+            <div class="top-bar-right">
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="https://portal.svfc-edu.com/login" class="portal-link">Portal</a>
+                <a href="login.html">Login</a>
+                <a href="#" id="desktop-search">
+                    <i class='bx bx-search-alt'></i></a>
+            </div>
+        </div>
+
+        <!-- Main Navigation Bar -->
+        <nav class="main-navbar">
+            <div class="logo">
+                <img src="assets/logo.png" alt="St. Vincent de Ferrer College of Camarin, Inc.">
+                <span>St. Vincent de Ferrer College of Camarin, Inc.</span>
+            </div>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="admission.html" class="active">Admissions</a></li>
+                    <li><a href="registrar.html">Registrar</a></li>
+                    <li><a href="jobs.html">Jobs</a></li>
+                </ul>
+                
+                <a href="https://svfc-edu.com/" class="enroll-btn">Enroll Now</a>
+            </div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <a href="#"><i class='bx bx-menu'></i></a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Title -->
+    <div class="page-title">
+        <h1>ADMISSIONS</h1>
+    </div>
+
+    <!-- About Admissions -->
+    <section class="about-admissions">
+        <h2>About Admissions</h2>
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla vestibulum tortor massa, sit amet bibendum dui iaculis nec. 
+            Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam in bibendum purus. 
+            Cras ultrices neque rutrum, rhoncus turpis quis, mollis lorem. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; 
+            Integer nec hendrerit nisl. Nunc eleifend eleifend nisl placerat volutpat. Donec aliquam venenatis eleifend. Vivamus magna felis, vulputate vitae condimentum non, fringilla eget elit.
+        </p>
+    </section>
+
+    <!-- Film Strip -->
+    <section class="film-strip-section">
+    <h2>Campus Facilities</h2>
+    <div class="film-strip-wrapper">
+        <div class="film-strip">
+            <img src="https://svfc-edu.com/public/img/facilities/library/img_1.jpg" alt="Campus 1" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/facilities/library/img_3.jpg" alt="Campus 2" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/facilities/gym/img_4.jpg" alt="Campus 3" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/facilities/gym/img_6.jpg" alt="Campus 4" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/facilities/gym/img_7.jpg" alt="Campus 5" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/facilities/library/img_16.jpg" alt="Campus 6" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/facilities/library/img_7.jpg" alt="Campus 7" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/facilities/library/img_14.jpg" alt="Campus 8" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/facilities/gym/img_8.jpg" alt="Campus 9" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/facilities/gym/img_2.jpg" alt="Campus 10" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/facilities/laboratory/img_9.jpg" alt="Campus 11" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/facilities/laboratory/img_2.jpg" alt="Campus 12" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/facilities/laboratory/img_7.jpg" alt="Campus 13" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/facilities/laboratory/img_3.jpg" alt="Campus 14" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/facilities/library/img_13.jpg" alt="Campus 15" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/facilities/library/img_14.jpg" alt="Campus 16" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/facilities/library/img_12.jpg" alt="Campus 17" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/facilities/library/img_2.jpg" alt="Campus 18" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/facilities/library/img_10.jpg" alt="Campus 19" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/facilities/library/img_4.jpg" alt="Campus 20" class="popup-image">
+        </div>
+    </div>
+    </section>
+
+    <!-- Admission Process -->
+    <section class="admission-process">
+        <h2>Admission Process</h2>
+        <div class="process-steps">
+            <div class="step-card"><span>1</span><p>Lorem</p></div>
+            <div class="step-card"><span>2</span><p>Lorem ipsum</p></div>
+            <div class="step-card"><span>3</span><p>Lorem ipsum dolor</p></div>
+            <div class="step-card"><span>4</span><p>Lorem ipsum dolor sit</p></div>
+            <div class="step-card"><span>5</span><p>Lorem ipsum dolor sit amet</p></div>
+        </div>
+    </section>
+
+    <!-- Pubmat -->
+    <section class="pubmat-section">
+        <div class="pubmat-grid">
+            <img src="https://svfc-edu.com/public/img/DHARBINGER-MAGAZINE/DHARBINGER-MAGAZINE-ISSUE-1_page-0017.jpg" alt="Pubmat 1" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/DHARBINGER-MAGAZINE/DHARBINGER-MAGAZINE-ISSUE-1_page-0022.jpg" alt="Pubmat 2" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/DHARBINGER-MAGAZINE/DHARBINGER-MAGAZINE-ISSUE-1_page-0026.jpg" alt="Pubmat 3" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/DHARBINGER-MAGAZINE/DHARBINGER-MAGAZINE-ISSUE-1_page-0024.jpg" alt="Pubmat 4" class="popup-image">
+        </div>
+    </section>
+
+    <!-- Policy (Accordion) -->
+    <section class="policy-section">
+        <h2>Admissions Policies</h2>
+        <div class="accordion">
+            <div class="accordion-item active">
+                <button class="accordion-header">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit?
+                </button>
+                <div class="accordion-content">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla vestibulum tortor massa, sit amet bibendum dui iaculis nec.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit?
+                </button>
+                <div class="accordion-content">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla vestibulum tortor massa, sit amet bibendum dui iaculis nec.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit?
+                </button>
+                <div class="accordion-content">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla vestibulum tortor massa, sit amet bibendum dui iaculis nec.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit?
+                </button>
+                <div class="accordion-content">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla vestibulum tortor massa, sit amet bibendum dui iaculis nec.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Modal (SAME as Registrar) -->
+    <div id="imageModal" class="modal">
+        <div class="modal-image-wrapper">
+            <span id="closeModal" class="close">&times;</span>
+            <img class="modal-content" id="modalImage" alt="Expanded view">
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>SVFC ADDRESS</h3>
+                <p>SVFC Compound, San Vicente Ferrer Road,<br> Brgy. 178, Camarin, Caloocan City</p>
+            </div>
+            <div class="footer-column">
+                <h3>OUR NEWSLETTER</h3>
+                <form>
+                    <input type="email" placeholder="Your E-mail" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+            <div class="footer-column">
+                <h3>FOLLOW US</h3>
+                <div class="social-icons">
+                    <a href="#"><i class='bx bxl-facebook-circle'></i></a>
+                    <a href="#"><i class='bx bxl-youtube'></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>CALL US</h3>
+                <p>0968-729-2593 | 0969-597-2577<br>0908-658-1680 | 0969-597-2586</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+        <p>© Copyright St. Vincent de Ferrer College of Camarin, Inc. All Rights Reserved</p>
+        <p>@ShamelleCalcetas</p>
+        </div>
+    </footer>
+</body>
+</html>

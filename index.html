@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVFC</title>
+    
+    <!-- Fonts and Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <!-- Header Navigation Bar -->
+    <header>
+        <!-- Top Bar -->
+        <div class="top-bar">
+            <div class="top-bar-left">
+                <span><i class='bx bxs-bell'></i> 25-26 School Year Information <a href="#">Learn More</a></span>
+            </div>
+            <div class="top-bar-right">
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="https://portal.svfc-edu.com/login" class="portal-link">Portal</a>
+                <a href="login.html">Login</a>
+                <a href="#" id="desktop-search">
+                    <i class='bx bx-search-alt'></i></a>
+            </div>
+        </div>
+
+        <!-- Main Navigation Bar -->
+        <nav class="main-navbar">
+            <div class="logo">
+                <img src="assets/logo.png" alt="St. Vincent de Ferrer College of Camarin, Inc.">
+                <span>St. Vincent de Ferrer College of Camarin, Inc.</span>
+            </div>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="admission.html">Admissions</a></li>
+                    <li><a href="registrar.html">Registrar</a></li>
+                    <li><a href="jobs.html">Jobs</a></li>
+                </ul>
+                
+                <a href="https://svfc-edu.com/" class="enroll-btn">Enroll Now</a>
+            </div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <a href="#"><i class='bx bx-menu'></i></a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Carousel Container -->
+    <div style="position: relative; width: 100%; max-width: 1920px; height: auto; overflow: hidden; margin: auto;">
+        <!-- Carousel Slides (Images) -->
+        <div id="carousel" style="display: flex; transition: transform 0.5s ease;">
+
+            <!-- Slide 1 -->
+            <div style="flex-shrink: 0; width: 100%; height: 100%;">
+                <img src="https://svfc-edu.com/public/img/facilities/school_building/img_1.jpg" alt="Image 1" style="width: 100%; height: 100%; object-fit: cover;">
+                
+                <!-- Quote + Button Container -->
+                <div class="quote-container">
+                    <h4 class="quote">The Home of Quality and Innovative Education</h4>
+                    <a href="admission.html">
+                        <button class="admission-btn">Go to Admissions</button>
+                    </a>
+                </div>
+            </div>
+        
+            <!-- Slide 2 -->
+            <div style="flex-shrink: 0; width: 100%; height: 100%;">
+                <img src="https://svfc-edu.com/public/img/facilities/library/img_17.jpg" alt="Image 2" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+
+            <!-- Slide 3 -->
+            <div style="flex-shrink: 0; width: 100%; height: 100%; position: relative;">
+                <img src="https://svfc-edu.com/public/img/facilities/laboratory/img_4.jpg" alt="Image 3" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+        </div>
+
+        <!-- Left Scroll Button -->
+        <button class="carousel-button" onclick="moveSlide(-1)" style="position: absolute; top: 50%; left: 10px; transform: translateY(-50%);">
+            &#10094;
+        </button>
+
+        <!-- Right Scroll Button -->
+        <button class="carousel-button" onclick="moveSlide(1)" style="position: absolute; top: 50%; right: 10px; transform: translateY(-50%);">
+            &#10095;
+        </button>
+
+
+        <!-- Circular Toggle Indicators -->
+        <div style="position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%); display: flex; gap: 10px;">
+            <span class="indicator" onclick="goToSlide(0)" style="width: 10px; height: 10px; background-color: #fff; border-radius: 50%; display: inline-block; cursor: pointer;"></span>
+            <span class="indicator" onclick="goToSlide(1)" style="width: 10px; height: 10px; background-color: #fff; border-radius: 50%; display: inline-block; cursor: pointer;"></span>
+            <span class="indicator" onclick="goToSlide(2)" style="width: 10px; height: 10px; background-color: #fff; border-radius: 50%; display: inline-block; cursor: pointer;"></span>
+        </div>
+    </div>
+
+    <!-- Animated Count -->
+    <section class="animated-container">
+        <h2>WELCOME TO SVFC!</h2>
+        <div class="counters">
+            <div class="counter-container">
+                <div class="counter" id="counter1">0</div>
+                <div class="label">Enrollees</div>
+            </div>
+            <div class="counter-container">
+                <div class="counter" id="counter2">0</div>
+                <div class="label">Followers</div>
+            </div>
+            <div class="counter-container">
+                <div class="counter" id="counter3">0</div>
+                <div class="label">Visits</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPECIAL ANNOUNCEMENT SECTION -->
+    <section class="special-announcement">
+        <h2>SPECIAL ANNOUNCEMENT</h2>
+        <div class="announcement-container">
+            <img src="https://svfc-edu.com/public/img/poster.webp" alt="Announcement 1" class="popup-image">
+            <img src="https://svfc-edu.com/public/img/process.webp" alt="Announcement 2" class="popup-image">
+        </div>
+
+        <!-- Image Modal -->
+        <div id="imageModal" class="modal">
+            <div class="modal-image-wrapper">
+                <span id="closeModal" class="close">&times;</span>
+                <img class="modal-content" id="modalImage" alt="Expanded view">
+            </div>
+        </div>
+    </section>
+
+    <!-- PRINCIPLES, VISION, AND MISSION SECTION -->
+    <section class="principles-vision-mission">
+        <div class="pvm-container">
+            <div class="pvm-box">
+                <h3>Our Principles</h3>
+                <p>The St. Vincent de Ferrer College of Camarin, Inc. was established to serve as a prime instrument in 
+                    educating and molding morally upright, self-reliant, God-fearing and community-oriented citizens of Camarin.</p>
+            </div>
+            <div class="pvm-box">
+                <h3>Our Vision</h3>
+                <p>We envision the St. Vincent de Ferrer College of Camarin, Inc. as a leading learner-centered arts 
+                    and trades skills institution, bridging perseverance and practical wisdom in the service of society.</p>
+            </div>
+            <div class="pvm-box">
+                <h3>Our Mission</h3>
+                <p>To achieve its vision, St. Vincent de Ferrer College of Camarin, Inc. shall pursue and commit to 
+                    develop highly competent, creative and competitive professionals and skilled workers.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWS AND EVENTS SECTION -->
+    <section class="news-events">
+        <h2>NEWS AND EVENTS</h2>
+        <div class="video-slider">
+            <button class="prev-btn">&#10094;</button>
+            <div class="video-frame">
+                <iframe id="news-video" src="https://www.youtube.com/embed/Xo3EIzg0Bx4" frameborder="0" allowfullscreen></iframe>
+                <iframe id="news-video2" src="https://www.youtube.com/embed/XDm7nyj_gQM" frameborder="0" allowfullscreen></iframe>
+                <iframe id="news-video3" src="https://www.youtube.com/embed/mqPmuhrC9Io" frameborder="0" allowfullscreen></iframe>
+            </div>
+            <button class="next-btn">&#10095;</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>SVFC ADDRESS</h3>
+                <p>SVFC Compound, San Vicente Ferrer Road, <br> Area D, Brgy. 178, Camarin, Caloocan City</p>
+            </div>
+            <div class="footer-column">
+                <h3>OUR NEWSLETTER</h3>
+                <form>
+                    <input type="email" placeholder="Your E-mail" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+            <div class="footer-column">
+                <h3>FOLLOW US</h3>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/SVFCofCamarinOfficialPage"><i class='bx bxl-facebook-circle'></i></a>
+                    <a href="https://www.youtube.com/@svfcmultimedia"><i class='bx bxl-youtube'></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>CALL US</h3>
+                <p>0968-729-2593 | 0969-597-2577<br>0908-658-1680 | 0969-597-2586</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© Copyright St. Vincent de Ferrer College of Camarin, Inc. All Rights Reserved</p>
+            <p>@ShamelleCalcetas</p>
+        </div>
+    </footer>
+</body>
+</html>

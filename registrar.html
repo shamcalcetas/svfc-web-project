@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVFC Registrar</title>
+    
+    <!-- Fonts and Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <!-- Header Navigation Bar -->
+    <header>
+        <div class="top-bar">
+            <div class="top-bar-left">
+                <span><i class='bx bxs-bell'></i> 25-26 School Year Information <a href="#">Learn More</a></span>
+            </div>
+            <div class="top-bar-right">
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="https://portal.svfc-edu.com/login" class="portal-link">Portal</a>
+                <a href="login.html">Login</a>
+                <a href="#" id="desktop-search">
+                    <i class='bx bx-search-alt'></i></a>
+            </div>
+        </div>
+
+        <nav class="main-navbar">
+            <div class="logo">
+                <img src="assets/logo.png" alt="St. Vincent de Ferrer College of Camarin, Inc.">
+                <span>St. Vincent de Ferrer College of Camarin, Inc.</span>
+            </div>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="admission.html">Admissions</a></li>
+                    <li><a href="registrar.html" class="active">Registrar</a></li>
+                    <li><a href="jobs.html">Jobs</a></li>
+                </ul>
+                <a href="https://svfc-edu.com/" class="enroll-btn">Enroll Now</a>
+            </div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <a href="#"><i class='bx bx-menu'></i></a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Title -->
+    <div class="page-title">
+        <h1>REGISTRAR</h1>
+    </div>
+
+    <!-- Registrar Content Layout -->
+    <section class="registrar-container">
+        <!-- LEFT COLUMN -->
+        <div class="registrar-main">
+            <!-- About -->
+            <section class="about-registrar">
+                <h2>About the Registrar's Office</h2>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla vestibulum tortor massa, sit amet bibendum dui iaculis nec. 
+                    Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam in bibendum purus. 
+                    Cras ultrices neque rutrum, rhoncus turpis quis, mollis lorem. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices 
+                    posuere cubilia curae; Integer nec hendrerit nisl. Nunc eleifend eleifend nisl placerat volutpat. Donec aliquam venenatis eleifend. 
+                    Vivamus magna felis, vulputate vitae condimentum non, fringilla eget elit.
+                </p>
+            </section>
+
+            <!-- Info Boxes -->
+            <div class="info-container">
+                <div class="info-box">
+                    <h3>Office Location</h3>
+                    <p>Registrar Department - 3rd Floor</p>
+                    <p>Registrar Concierge - Ground Floor</p>
+                </div>
+                <div class="info-box">
+                    <h3>Contact Information</h3>
+                    <p>Phone: (+63) 969 205 8821</p>
+                    <p>Email: registrar@svfc.edu.ph</p>
+                </div>
+            </div>
+
+            <!-- Announcements -->
+            <section class="announcements">
+                <h2>Announcements</h2>
+                <div class="announcements-container">
+                    <div class="announcement-card">
+                        <img src="assets/announcement.jpg" alt="announce" class="popup-image">
+                        <div class="announcement-info">
+                            <span class="date">January 22, 2025</span>
+                            <h4>SVFC Announcement 0.1</h4>
+                        </div>
+                    </div>
+                    <div class="announcement-card">
+                        <img src="assets/announcement.jpg" alt="announce" class="popup-image">
+                        <div class="announcement-info">
+                            <span class="date">May 21, 2025</span>
+                            <h4>SVFC Announcement 1.01</h4>
+                    </div>
+                    </div>
+                    <div class="announcement-card">
+                        <img src="assets/announcement.jpg" alt="announce" class="popup-image">
+                        <div class="announcement-info">
+                            <span class="date">August 9, 2025</span>
+                            <h4>SVFC Announcement 2.0</h4>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ -->
+            <section class="faq-section">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-question">Lorem ipsum dolor sit amet, consectetur adipiscing elit?</button>
+                        <div class="faq-answer">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla vestibulum tortor massa, sit amet bibendum dui iaculis nec.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">Lorem ipsum dolor sit amet, consectetur adipiscing elit?</button>
+                        <div class="faq-answer">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla vestibulum tortor massa, sit amet bibendum dui iaculis nec.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">Lorem ipsum dolor sit amet, consectetur adipiscing elit?</button>
+                        <div class="faq-answer">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla vestibulum tortor massa, sit amet bibendum dui iaculis nec.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">Lorem ipsum dolor sit amet, consectetur adipiscing elit?</button>
+                        <div class="faq-answer">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla vestibulum tortor massa, sit amet bibendum dui iaculis nec.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Team Officers -->
+            <section class="team-section">
+                <h2>Team Officers</h2>
+                <div class="team-officers">
+                    <!-- Top Officer -->
+                    <div class="officer-card horizontal-card">
+                        <img src="assets/logo.png" alt="Ms. Angela Cereno">
+                        <div class="officer-info">
+                            <h3>Ms. Angela Cereno</h3>
+                            <span>Registrar</span>
+                        </div>
+                    </div>
+
+                    <!-- Bottom Row -->
+                    <div class="officers-row">
+                        <div class="officer-card horizontal-card">
+                            <img src="assets/logo.png" alt="Ms. Liezel Filomeno">
+                            <div class="officer-info">
+                                <h3>Ms. Liezel Filomeno</h3>
+                                <span>Scholarship</span>
+                            </div>
+                        </div>
+
+                        <div class="officer-card horizontal-card">
+                            <img src="assets/logo.png" alt="Ms. Cristy Catantan">
+                            <div class="officer-info">
+                                <h3>Ms. Cristy Catantan</h3>
+                                <span>Concierge</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <aside class="registrar-sidebar">
+            <h3>Quick Links</h3>
+            <div class="quick-links">
+                <div class="side-item">
+                    <p>"SO THAT THE PUBLIC MAY KNOW"</p>
+                    <img src="assets/quicklinks(1).jpg" alt="quick links" class="popup-image">
+                </div>
+                <div class="side-item">
+                    <p>A Response to CHED’s Public Notice on SVDFCC... cont</p>
+                    <img src="assets/quicklinks(2).jpg" alt="quick links" class="popup-image">
+                </div>
+            </div>
+            <div class="business-hours-container">
+                <div class="business-hours">
+                    <p><strong>Business Hours</strong></p>
+                    <p>Mondays–Fridays 8:00AM – 5:00PM</p>
+                    <p>Email: registrar@svfc.edu.ph</p>
+                    <p>Tel: 899–10–100 / 899–10–110</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Image Modal -->
+        <div id="imageModal" class="modal">
+            <div class="modal-image-wrapper">
+                <span id="closeModal" class="close">&times;</span>
+                <img class="modal-content" id="modalImage" alt="Expanded view">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>SVFC ADDRESS</h3>
+                <p>SVFC Compound, San Vicente Ferrer Road, <br> Area D, Brgy. 178, Camarin, Caloocan City</p>
+            </div>
+            <div class="footer-column">
+                <h3>OUR NEWSLETTER</h3>
+                <form>
+                    <input type="email" placeholder="Your E-mail" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+            <div class="footer-column">
+                <h3>FOLLOW US</h3>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/SVFCofCamarinOfficialPage"><i class='bx bxl-facebook-circle'></i></a>
+                    <a href="https://www.youtube.com/@svfcmultimedia"><i class='bx bxl-youtube'></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>CALL US</h3>
+                <p>0968-729-2593 | 0969-597-2577<br>0908-658-1680 | 0969-597-2586</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© Copyright St. Vincent de Ferrer College of Camarin, Inc. All Rights Reserved</p>
+            <p>@ShamelleCalcetas</p>
+        </div>
+    </footer>
+</body>
+</html>

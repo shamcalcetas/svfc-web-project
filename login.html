@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVFC Login</title>
+    
+    <!-- Fonts and Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header>
+        <!-- Top Bar -->
+        <div class="top-bar">
+            <div class="top-bar-left">
+                <span><i class='bx bxs-bell'></i> 25-26 School Year Information <a href="#">Learn More</a></span>
+            </div>
+            <div class="top-bar-right">
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="https://portal.svfc-edu.com/login" class="portal-link">Portal</a>
+                <a href="login.html" class="active">Login</a>
+                <a href="#" id="desktop-search">
+                    <i class='bx bx-search-alt'></i></a>
+            </div>
+        </div>
+
+        <!-- Main Navigation Bar -->
+        <nav class="main-navbar">
+            <div class="logo">
+                <img src="assets/logo.png" alt="St. Vincent de Ferrer College of Camarin, Inc.">
+                <span>St. Vincent de Ferrer College of Camarin, Inc.</span>
+            </div>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="admission.html">Admissions</a></li>
+                    <li><a href="registrar.html">Registrar</a></li>
+                    <li><a href="jobs.html">Jobs</a></li>
+                </ul>
+                
+                <a href="https://svfc-edu.com/" class="enroll-btn">Enroll Now</a>
+            </div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <a href="#"><i class='bx bx-menu'></i></a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Login Section -->
+    <section class="login-section">
+        <div class="login-container">
+            <h2>Login to Your Account</h2>
+            <form action="#" method="POST">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+                
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+                
+                <button type="submit" class="admission-btn login-btn">Login</button>
+            </form>
+            <p class="login-note">Don't have an account? <a href="#">Register here</a></p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>SVFC ADDRESS</h3>
+                <p>SVFC Compound, San Vicente Ferrer Road, <br> Area D, Brgy. 178, Camarin, Caloocan City</p>
+            </div>
+            <div class="footer-column">
+                <h3>OUR NEWSLETTER</h3>
+                <form>
+                    <input type="email" placeholder="Your E-mail" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+            <div class="footer-column">
+                <h3>FOLLOW US</h3>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/SVFCofCamarinOfficialPage"><i class='bx bxl-facebook-circle'></i></a>
+                    <a href="https://www.youtube.com/@svfcmultimedia"><i class='bx bxl-youtube'></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>CALL US</h3>
+                <p>0968-729-2593 | 0969-597-2577<br>0908-658-1680 | 0969-597-2586</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© Copyright St. Vincent de Ferrer College of Camarin, Inc. All Rights Reserved</p>
+            <p>@ShamelleCalcetas</p>
+        </div>
+    </footer>
+</body>
+</html>

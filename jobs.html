@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SVFC Jobs</title>
+
+  <!-- Fonts and Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="top-bar">
+      <div class="top-bar-left">
+        <span><i class='bx bxs-bell'></i> 25-26 School Year Information <a href="#">Learn More</a></span>
+      </div>
+      <div class="top-bar-right">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://portal.svfc-edu.com/login" class="portal-link">Portal</a>
+        <a href="login.html">Login</a>
+        <a href="#" id="desktop-search">
+                    <i class='bx bx-search-alt'></i></a>
+      </div>
+    </div>
+
+    <nav class="main-navbar">
+      <div class="logo">
+        <img src="assets/logo.png" alt="SVFC Logo">
+        <span>St. Vincent de Ferrer College of Camarin, Inc.</span>
+      </div>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="admission.html">Admissions</a></li>
+          <li><a href="registrar.html">Registrar</a></li>
+          <li><a href="jobs.html" class="active">Jobs</a></li>
+        </ul>
+        <a href="https://svfc-edu.com/" class="enroll-btn">Enroll Now</a>
+      </div>
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <a href="#"><i class='bx bx-menu'></i></a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Page Title -->
+  <div class="page-title">
+    <h1>JOBS</h1>
+  </div>
+
+  <!-- About Jobs -->
+  <section class="about-jobs">
+    <h2>About Job Opportunities</h2>
+    <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla vestibulum tortor massa, sit amet bibendum dui iaculis nec. 
+        Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Etiam in bibendum purus. 
+        Cras ultrices neque rutrum, rhoncus turpis quis, mollis lorem. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; 
+        Integer nec hendrerit nisl. Nunc eleifend eleifend nisl placerat volutpat. Donec aliquam venenatis eleifend. Vivamus magna felis, vulputate vitae condimentum non, fringilla eget elit.
+    </p>
+  </section>
+
+  <!-- Available Positions -->
+  <section class="jobs-section">
+    <h2>Available Positions</h2>
+    <div class="jobs-grid">
+      <!-- Job Card Example -->
+      <div class="job-card" onclick="openJobDetails(0)">
+        <h3>English Teacher</h3>
+        <p class="meta">Full-time • Caloocan Campus</p>
+        <p class="short-desc">We are seeking a passionate English teacher to inspire students and foster language excellence.</p>
+      </div>
+
+      <div class="job-card" onclick="openJobDetails(1)">
+        <h3>Mathematics Teacher</h3>
+        <p class="meta">Full-time • Caloocan Campus</p>
+        <p class="short-desc">Deliver engaging and effective math lessons for junior and senior high school students.</p>
+      </div>
+
+      <div class="job-card" onclick="openJobDetails(2)">
+        <h3>Science Laboratory Assistant</h3>
+        <p class="meta">Part-time • Caloocan Campus</p>
+        <p class="short-desc">Assist in preparing experiments, managing lab equipment, and ensuring safety standards.</p>
+      </div>
+
+      <div class="job-card" onclick="openJobDetails(3)">
+        <h3>Guidance Counselor</h3>
+        <p class="meta">Full-time • Caloocan Campus</p>
+        <p class="short-desc">Provide counseling services, career guidance, and emotional support to students.</p>
+      </div>
+
+      <div class="job-card" onclick="openJobDetails(4)">
+        <h3>Registrar Assistant</h3>
+        <p class="meta">Full-time • Caloocan Campus</p>
+        <p class="short-desc">Support the registrar’s office in processing academic records and student documents.</p>
+      </div>
+
+      <div class="job-card" onclick="openJobDetails(5)">
+        <h3>IT Support Specialist</h3>
+        <p class="meta">Full-time • Caloocan Campus</p>
+        <p class="short-desc">Provide technical assistance to faculty and students, maintain network systems.</p>
+      </div>
+
+      <div class="job-card" onclick="openJobDetails(6)">
+        <h3>School Nurse</h3>
+        <p class="meta">Full-time • Caloocan Campus</p>
+        <p class="short-desc">Ensure student health and wellness, provide first aid and medical support.</p>
+      </div>
+
+      <div class="job-card" onclick="openJobDetails(7)">
+        <h3>HR Assistant</h3>
+        <p class="meta">Full-time • Caloocan Campus</p>
+        <p class="short-desc">Assist in recruitment, onboarding, and maintaining personnel records.</p>
+      </div>
+
+      <div class="job-card" onclick="openJobDetails(8)">
+        <h3>Security Personnel</h3>
+        <p class="meta">Full-time • Caloocan Campus</p>
+        <p class="short-desc">Maintain campus safety and enforce security protocols at all times.</p>
+      </div>
+
+      <div class="job-card" onclick="openJobDetails(9)">
+        <h3>Library Assistant</h3>
+        <p class="meta">Part-time • Caloocan Campus</p>
+        <p class="short-desc">Support library operations, assist students, and maintain resources.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Job Details Panel -->
+    <div id="jobDetailsPanel" class="job-details-panel">
+    <div class="job-details-content">
+        <span class="close-btn" onclick="closeJobDetails()">&times;</span>
+        <h2 id="jobTitle"></h2>
+        <p id="jobMeta" class="meta"></p>
+        <div id="jobDescription"></div>
+        <div id="jobRequirements"></div>
+        <button class="apply-btn">Apply Now</button>
+    </div>
+    </div>
+
+    <!-- Overlay for dark background -->
+    <div id="overlay" class="overlay" onclick="closeJobDetails()"></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <h3>SVFC ADDRESS</h3>
+        <p>SVFC Compound, San Vicente Ferrer Road,<br> Brgy. 178, Camarin, Caloocan City</p>
+      </div>
+      <div class="footer-column">
+        <h3>OUR NEWSLETTER</h3>
+        <form>
+          <input type="email" placeholder="Your E-mail" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+      <div class="footer-column">
+        <h3>FOLLOW US</h3>
+        <div class="social-icons">
+          <a href="#"><i class='bx bxl-facebook-circle'></i></a>
+          <a href="#"><i class='bx bxl-youtube'></i></a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h3>CALL US</h3>
+        <p>0968-729-2593 | 0969-597-2577<br>0908-658-1680 | 0969-597-2586</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© Copyright St. Vincent de Ferrer College of Camarin, Inc. All Rights Reserved</p>
+      <p>@ShamelleCalcetas</p>
+    </div>
+  </footer>
+
+  <script>
+        const jobsData = [
+            {
+            title: "English Teacher (High School)",
+            type: "Full-time • Caloocan Campus",
+            description: "Responsible for delivering engaging English language and literature lessons to high school students.",
+            requirements: "<ul><li>Education degree with major in English</li><li>At least 1 year teaching experience</li><li>Excellent communication skills</li></ul>"
+            },
+            {
+            title: "Math Teacher (Junior High)",
+            type: "Full-time • Caloocan Campus",
+            description: "Teaches math subjects to junior high students with clarity and enthusiasm.",
+            requirements: "<ul><li>Education degree major in Mathematics</li><li>Strong teaching background</li></ul>"
+            },
+            {
+            title: "Science Laboratory Assistant",
+            type: "Part-time • Caloocan Campus",
+            description: "Assist in preparing science experiments, organizing laboratory materials, and ensuring that equipment is properly maintained.",
+            requirements: "<ul><li>Graduate of any Science-related course</li><li>Knowledge of basic laboratory tools and equipment</li></ul>"
+            },
+            {
+            title: "Guidance Counselor",
+            type: "Full-time • Caloocan Campus",
+            description: "Provides guidance and counseling to students, assisting in their academic and personal development.",
+            requirements: "<ul><li>Degree in Psychology or Guidance and Counseling</li><li>Licensed Guidance Counselor (preferred)</li></ul>"
+            },
+            {
+            title: "Registrar Assistant",
+            type: "Full-time • Caloocan Campus",
+            description: "Supports registrar operations and handles student records with accuracy.",
+            requirements: "<ul><li>Attention to detail</li><li>Basic clerical skills</li></ul>"
+            },
+            {
+            title: "IT Support Specialist",
+            type: "Full-time • Caloocan Campus",
+            description: "Provides tech support to faculty and staff, maintaining systems and networks.",
+            requirements: "<ul><li>BS in IT or related course</li><li>Knowledge of basic troubleshooting</li></ul>"
+            },
+            {
+            title: "School Nurse",
+            type: "Full-time • Caloocan Campus",
+            description: "Ensures health services and first aid are available to students and staff.",
+            requirements: "<ul><li>BS Nursing, with PRC license</li><li>Experience in school or clinic setting</li></ul>"
+            },
+            {
+            title: "HR Assistant",
+            type: "Full-time • Caloocan Campus",
+            description: "Provides support to the Human Resources department in various administrative and HR-related tasks.",
+            requirements: "<ul><li>Excellent communication and interpersonal skills</li><li>Basic knowledge of labor laws and HR procedures</li></ul>"
+            },
+            {
+            title: "Campus Security Personnel",
+            type: "Full-time • Caloocan Campus",
+            description: "Maintains campus security and safety of students, staff, and guests.",
+            requirements: "<ul><li>Experience in security work</li><li>Physically fit</li></ul>"
+            },
+            {
+            title: "Library Assistant",
+            type: "Full-time • Caloocan Campus",
+            description: "Assists in library operations and helps students with research resources.",
+            requirements: "<ul><li>Graduate of any 4-year course</li><li>Organized and friendly</li></ul>"
+            }
+        ];
+
+        function openJobDetails(index) {
+        const job = jobsData[index];
+        document.getElementById('jobTitle').innerText = job.title;
+        document.getElementById('jobMeta').innerText = job.type;
+        document.getElementById('jobDescription').innerHTML = `<h3>Description</h3><p>${job.description}</p>`;
+        document.getElementById('jobRequirements').innerHTML = `<h3>Requirements</h3>${job.requirements}`;
+
+        document.getElementById('jobDetailsPanel').classList.add('open');
+        document.getElementById('overlay').classList.add('open');
+        }
+
+        function closeJobDetails() {
+        document.getElementById('jobDetailsPanel').classList.remove('open');
+        document.getElementById('overlay').classList.remove('open');
+        }
+    </script>
+</body>
+</html>
